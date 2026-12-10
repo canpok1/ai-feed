@@ -3,7 +3,7 @@ module github.com/canpok1/ai-feed
 go 1.26.0
 
 require (
-	github.com/mmcdole/gofeed v1.7.0
+	github.com/mmcdole/gofeed/v2 v2.0.0
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/mock v0.6.0
@@ -13,6 +13,7 @@ require (
 require (
 	github.com/fatih/color v1.19.0
 	github.com/go-test/deep v1.1.2
+	github.com/mmcdole/gofeed v1.7.0
 	github.com/slack-go/slack v0.36.0
 	github.com/yitsushi/go-misskey v1.1.6
 	google.golang.org/genai v1.82.0
