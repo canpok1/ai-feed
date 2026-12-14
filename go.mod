@@ -3,7 +3,6 @@ module github.com/canpok1/ai-feed
 go 1.26.0
 
 require (
-	github.com/mmcdole/gofeed/v2 v2.0.0
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/mock v0.6.0
