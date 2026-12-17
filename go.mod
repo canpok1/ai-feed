@@ -15,7 +15,7 @@ require (
 	github.com/mmcdole/gofeed v1.7.0
 	github.com/slack-go/slack v0.36.0
 	github.com/yitsushi/go-misskey v1.1.6
-	google.golang.org/genai v1.83.0
+	google.golang.org/genai v1.84.0
 )
 
 require (
